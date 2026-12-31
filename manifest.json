@@ -1,0 +1,11 @@
+{
+  "display_name": "柏宝绘 · TT 一体版",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "柏柏 / Dtpqs / 舟曲万春",
+  "version": "0.2.26",
+  "minimum_client_version": "1.12.13",
+  "auto_update": true
+}
