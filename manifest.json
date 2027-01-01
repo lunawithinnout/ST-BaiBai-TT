@@ -5,7 +5,7 @@
   "optional": [],
   "js": "index.js",
   "author": "柏柏 / Dtpqs / 舟曲万春",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "minimum_client_version": "1.12.13",
   "auto_update": true
 }
