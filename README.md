@@ -2,6 +2,10 @@
 
 基于 [柏柏 / Dtpqs 二创冬雪版](https://github.com/Dtpqs/ST-BaiBai-Image-R3) v0.2.0 修改，TT 版维护署名为舟曲万春。
 
+## 1.2.1 正文提取兼容修复
+
+兼容文本围栏、带正文标题的折叠区和空正文标签。更新后刷新酒馆，在设置中点「预览最近一楼正文」即可检查，不调用模型。
+
 ## 1.2.0 特典集邮册
 
 参考 [ST-Bonus-StampAlbum](https://github.com/Dtpqs/ST-Bonus-StampAlbum) 的功能，使用柏宝绘盲盒接口独立实现。已内置，可停用单独安装的集邮册。
